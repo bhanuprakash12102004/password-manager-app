@@ -1,0 +1,267 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.main-background {
+  background-image: linear-gradient(to bottom, #9ba9eb, #c3caea);
+  padding: 20px 40px;
+  height: 100vh;
+  overflow-y: auto;
+}
+.password-manager-image {
+  height: 50px;
+  margin-bottom: 30px;
+}
+.add-password-section {
+  width: 100%;
+  background-color: #5763a5;
+  height: 43%;
+  display: flex;
+  justify-content: space-between;
+  padding: 45px;
+}
+.add-password {
+  background-color: #454f84;
+  padding: 20px;
+  width: 40%;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.heading-add-pass {
+  color: #f8fafc;
+  font-size: 20px;
+  font-family: 'Roboto';
+  font-weight: bold;
+}
+.row {
+  display: flex;
+  align-items: center;
+  width: 90%;
+  margin-top: 20px;
+}
+.logo {
+  height: 20px;
+  width: 20px;
+}
+.logo-container {
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  background-color: #f8fafc;
+  align-items: center;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+.input {
+  height: 35px;
+  border: none;
+  border-right: #94a3b8 1px solid;
+  outline: none;
+  color: #64748b;
+  font-weight: bold;
+  font-size: 13px;
+  padding-left: 10px;
+  width: 340px;
+}
+.add-button {
+  background-color: #0b69ff;
+  color: #f8fafc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  font-size: 12px;
+  font-weight: bold;
+  align-self: flex-end;
+  border: none;
+  margin-top: 20px;
+  width: 70px;
+}
+.form-footer {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.your-password-section {
+  width: 100%;
+  background-color: #5763a5;
+  min-height: 43%;
+  margin-top: 40px;
+  padding: 45px;
+  overflow-y: auto;
+}
+.roww {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.search-container {
+  display: flex;
+  border: 1px solid #94a3b8;
+  background-color: #f8fafc;
+  height: 25px;
+}
+
+.containerr {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 6px;
+  border-right: 1px solid #94a3b8;
+}
+
+.search-image {
+  height: 12px;
+  width: 12px;
+}
+
+.inputEl {
+  border: none;
+  outline: none;
+  font-size: 12px;
+  padding-left: 6px;
+  color: #64748b;
+  font-weight: bold;
+}
+.mar {
+  margin-right: 100px;
+}
+hr {
+  opacity: 0.5;
+}
+label {
+  color: #f8fafc;
+  font-size: 13px;
+  font-family: 'Roboto';
+  font-weight: bold;
+}
+.show-pass {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+.show-pass-input {
+  height: 20px;
+  width: 20px;
+}
+.passwordImage {
+  width: 300px;
+
+  height: 200px;
+}
+.no-password-cont {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.passwordCount {
+  border: #b6c3ca 1px solid;
+  width: 30px;
+  height: 16px;
+  text-align: center;
+  color: #ffffff;
+  font-size: 10px;
+  border-radius: 13px;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  margin-left: 15px;
+  align-items: center;
+}
+.balance {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.password-list-container {
+  display: grid;
+  grid-template-columns: repeat(3, 300px);
+  gap: 70px;
+  list-style-type: none;
+  padding: 0px;
+  margin: 0px;
+}
+
+.each-pass-cont {
+  border: 1px solid #ffffff;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  background-color: #454f84;
+  min-width: 280px;
+}
+
+.website-first {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #10b981;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 18px;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  margin-right: 16px;
+  flex-shrink: 0;
+}
+
+.each-pass-cont div:nth-child(2) {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.website {
+  color: #ffffff;
+  font-weight: bold;
+  font-family: 'Roboto';
+  font-size: 14px;
+  margin: 0;
+}
+
+.username {
+  color: #d1d5db;
+  font-size: 13px;
+  margin: 2px 0;
+}
+
+.password {
+  color: #d1d5db;
+  font-size: 13px;
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+.deleteButton {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.delete-icon {
+  height: 20px;
+  width: 20px;
+}
+.stars {
+  margin-top: 7px;
+  width: 100px;
+}
